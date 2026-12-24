@@ -1,16 +1,17 @@
-## Hi there 👋
+# Greetings, I'm HollySmith190
 
-<!--
-**HollySmith190/HollySmith190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer. Code. Coffee. Repeat.
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Hebrew & Mandarin speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves camping and drums. Usually outside when the weather cooperates.
+
+**What do you work with?**
+`OCaml` · `Python & FastAPI` · `Python, Go & Rust` · `Python & PyTorch` · `Julia`.
+
+**What do you do?**
+I'm a Android developer. Curiosity-driven developer. Based in Brno, Czechia.
+
+_Happy coding!_
